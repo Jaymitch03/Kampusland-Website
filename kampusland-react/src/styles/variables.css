@@ -1,0 +1,9 @@
+:root {
+  --green: #2e7d32;       /* Deep earthy green for primary actions */
+  --green-600: #1b5e20;   /* Darker green for hover states */
+  --sky: #558b2f;         /* Muted olive green (instead of blue) */
+  --text: #3e2723;        /* Dark brown for primary text */
+  --muted: #5d4037;       /* Softer brown for secondary text */
+  --border: #d7ccc8;      /* Warm gray-beige border */
+  --bg: #fdfcf9;          /* Slightly off-white background */
+}
